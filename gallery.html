@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Чудовий ранок</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand" data-i18n="brand_name">Чудовий ранок</div>
+    <nav class="main-nav">
+      <a href="index.html" data-i18n="nav_index">Головна</a>
+      <a href="about.html" data-i18n="nav_about">Про нас</a>
+      <a href="services.html" data-i18n="nav_services">Меню</a>
+      <a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a>
+      <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+    </nav>
+    <div class="lang-switch">
+      <button data-lang="uk">UA</button>
+      <button data-lang="ru">RU</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main class="editorial-main">
+    <section class="gallery-section">
+      <h1 class="page-title" data-i18n="gallery_h1">Фотогалерея</h1>
+      <p class="page-lead" data-i18n="gallery_lead">Візуальні матеріали та інтер'єр кав'ярні «Чудовий ранок».</p>
+
+      <div class="gallery-grid">
+        <figure class="gallery-figure">
+          <img src="images/photo-02.jpg" alt="Інтер'єр кав'ярні Чудовий ранок" loading="lazy">
+          <figcaption data-i18n="cap_1">Загальний вигляд інтер'єру закладу</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/photo-03.jpg" alt="Простір для відпочинку в кав'ярні" loading="lazy">
+          <figcaption data-i18n="cap_2">Зона для спокійного відпочинку</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/photo-04.jpg" alt="Деталі кав'ярні Чудовий ранок" loading="lazy">
+          <figcaption data-i18n="cap_3">Охайний та сучасний дизайн</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer_text">© Чудовий ранок. Вулиця Івана Мазепи, Золочів, Львівська область.</p>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
